@@ -33,9 +33,9 @@
 
 ## 示例
 
-- 快速开始
-- 构建客户端
-  - STS 认证方式
-- 调用
-- 处理响应报文
-- 依赖注入
+- [[快速开始|QuickStart]]
+- [[构建客户端|BuildClient]]
+  - [[STS 认证方式|BuildClient#构建使用-sts-的-ilogserviceclient]]
+- [[调用接口|Invocation]]
+- [[处理响应结果|HandlingResponse]]
+- [[依赖注入|DependencyInjection]]
