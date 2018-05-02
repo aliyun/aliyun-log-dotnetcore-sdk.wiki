@@ -37,5 +37,5 @@
 - [[构建客户端|BuildClient]]
   - [[STS 认证方式|BuildClient#构建使用-sts-的-ilogserviceclient]]
 - [[调用接口|Invocation]]
-- [[处理响应结果|HandlingResponse]]
+- [[处理响应结果|HandleResponse]]
 - [[依赖注入|DependencyInjection]]
