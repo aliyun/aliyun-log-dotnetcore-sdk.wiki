@@ -60,7 +60,7 @@ public static class LogServiceClientFactory
 
 ## 构建完整的 `ILogServiceClient`
 
-当前版本构建 `ILogServiceClient` 支持如下设置，更多信息请参阅 [HttpLogServiceClientBuilder](../Aliyun.Api.LogService/Infrastructure/Protocol/Http/HttpLogServiceClientBuilder.cs) 的文档。
+当前版本构建 `ILogServiceClient` 支持如下设置，更多信息请参阅 [HttpLogServiceClientBuilder](../blob/master/Aliyun.Api.LogService/Infrastructure/Protocol/Http/HttpLogServiceClientBuilder.cs) 的文档。
 
 ```csharp
 public static ILogServiceClient BuildFullClient()
@@ -100,4 +100,4 @@ public static ILogServiceClient BuildCustomClient()
 
 ## 更多
 
-更多内容，请参考：[Aliyun.Api.LogService.Examples/BuildClient](../Aliyun.Api.LogService.Examples/BuildClient)
+更多内容，请参考：[Aliyun.Api.LogService.Examples/BuildClient](../tree/master/Aliyun.Api.LogService.Examples/BuildClient)

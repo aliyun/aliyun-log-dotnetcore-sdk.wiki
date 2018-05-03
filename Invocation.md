@@ -8,7 +8,7 @@ SDK 中所有的接口调用均采用 *request-response* 模式，入参均为 `
 
 在简单入参的接口上，SDK 添加了扩展方法将简单的请求对象的属性展开到方法入参中，以便调用者使用。
 
-> 扩展方法详情见：[LogServiceClientExtensions](../Aliyun.Api.LogService/LogServiceClientExtensions.cs)
+> 扩展方法详情见：[LogServiceClientExtensions](../blob/master/Aliyun.Api.LogService/LogServiceClientExtensions.cs)
 
 ```csharp
 using System;

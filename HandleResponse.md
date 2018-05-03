@@ -1,6 +1,6 @@
 # 处理响应结果
 
-SDK 中所有有返回内容的调用均统一返回 [`IResponse<XxxResult>`](../Aliyun.Api.LogService/Infrastructure/Protocol/IResponse.cs) 作为包装。
+SDK 中所有有返回内容的调用均统一返回 [`IResponse<XxxResult>`](../blob/master/Aliyun.Api.LogService/Infrastructure/Protocol/IResponse.cs) 作为包装。
 返回结果通过 `IResponse<T>.Result` 获取，错误信息通过 `IResponse.Error` 获取。
 
 ## 获取响应结果
@@ -97,4 +97,4 @@ public static void HandleError(Error error)
 }
 ```
 
-> 更多错误码的使用场景见：[ErrorCodeTests](../Aliyun.Api.LogService.Tests/Infrastruture/Protocol/ErrorCodeTests.cs)
+> 更多错误码的使用场景见：[ErrorCodeTests](../blob/master/Aliyun.Api.LogService.Tests/Infrastruture/Protocol/ErrorCodeTests.cs)
