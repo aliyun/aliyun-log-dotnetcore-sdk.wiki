@@ -47,10 +47,10 @@ public static class LogServiceClientFactory
         // 创建定时任务刷新服务凭据。
         var timer = new Timer
         (
-            _ => credential = AssumeRole(), // 从 STS 服务获取凭据并更新当前凭据。
+            _ => credential = AssumeRoleOrThrow(), // 从 STS 服务获取凭据并更新当前凭据（注：此调用假定有返回值时总是成功，在失败时抛出异常）。
             null,
-            0,                              // 立即启动。
-            3600 * 1000                     // 每10分钟执行。
+            0,                                     // 立即启动。
+            3600 * 1000                            // 每10分钟执行。
         );
 
         return client;
