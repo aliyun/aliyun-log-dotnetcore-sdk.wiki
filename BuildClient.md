@@ -26,7 +26,7 @@ public static ILogServiceClient BuildSimpleClient()
 
 ```csharp
 using System;
-using System.Threading;
+using System.Timers;
 using Aliyun.Api.LogService;
 using Aliyun.Api.LogService.Infrastructure.Authentication;
 
@@ -45,13 +45,9 @@ public static class LogServiceClientFactory
             .Build();
 
         // 创建定时任务刷新服务凭据。
-        var timer = new Timer
-        (
-            _ => credential = AssumeRoleOrThrow(), // 从 STS 服务获取凭据并更新当前凭据（注：此调用假定有返回值时总是成功，在失败时抛出异常）。
-            null,
-            0,                                     // 立即启动。
-            3600 * 1000                            // 每10分钟执行。
-        );
+        this.timer = new Timer(TimeSpan.FromMinutes(10).TotalMilliseconds);       // 每10分钟执行
+        this.timer.Elapsed += (sender, args) => credential = AssumeRoleOrThrow(); // 定时执行的任务
+        this.timer.Start();
 
         return client;
     }
