@@ -42,16 +42,4 @@
 
 ## 性能
 
-```ini
-BenchmarkDotNet=v0.10.14, OS=macOS High Sierra 10.13.4 (17E202) [Darwin 17.5.0]
-Intel Core i7-4770HQ CPU 2.20GHz (Haswell), 1 CPU, 8 logical and 4 physical cores
-.NET Core SDK=2.1.4
-  [Host]     : .NET Core 2.0.5 (CoreCLR 4.6.0.0, CoreFX 4.6.26018.01), 64bit RyuJIT
-  DefaultJob : .NET Core 2.0.5 (CoreCLR 4.6.0.0, CoreFX 4.6.26018.01), 64bit RyuJIT
-```
-
-|                       Method |        Mean |     Error |     StdDev | Scaled | ScaledSD |
-|----------------------------- |------------:|----------:|-----------:|-------:|---------:|
-|        PostLogStoreLogs_Base |    63.16 ms |  1.254 ms |   3.327 ms |   1.00 |     0.00 |
-|  PostLogStoreLogs_10Parallel |   271.49 ms |  5.259 ms |   6.458 ms |   4.31 |     0.24 |
-| PostLogStoreLogs_100Parallel | 2,467.60 ms | 49.280 ms | 108.170 ms |  39.18 |     2.62 |
+详见 [[性能报告|Benchmark]]
