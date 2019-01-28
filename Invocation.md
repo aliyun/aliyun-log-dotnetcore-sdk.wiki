@@ -89,7 +89,7 @@ namespace Examples
     {
         static async Task<IResponse> InvokeWithTpl(ILogServiceClient client)
         {
-            return await client
+            return client
                 .GetLogsAsync("example-logstore", DateTimeOffset.MinValue, DateTimeOffset.UtcNow)
                 .ContinueWith(r => r.Result as IResponse);
         }
@@ -113,7 +113,7 @@ namespace Examples
     {
         static IResponse InvokeSynchronously(ILogServiceClient client)
         {
-            return await client
+            return client
                 .GetLogsAsync("example-logstore", DateTimeOffset.MinValue, DateTimeOffset.UtcNow)
                 .Result; // 访问 `Result` 属性会阻塞当前线程直到取得结果。
         }
